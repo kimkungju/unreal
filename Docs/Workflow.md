@@ -36,6 +36,7 @@ Tripo나 이미지 생성으로 만든 것이 최종 화면에 남으면 Steam �
 ## 3. 프로젝트에 넣은 스킬
 
 위치: `.claude/skills/`. 출처와 검토 기록: `.claude/skills/SOURCES.md`.
+단계마다 무엇을 언제 넣을지는 `Docs/SkillMap.md`.
 이 저장소에서 여는 Claude Code 세션(클라우드든 경주 PC든)은 이 스킬들을 자동으로 불러 쓴다.
 
 | 스킬 | 쓰는 곳 |
