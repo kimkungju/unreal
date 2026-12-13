@@ -47,6 +47,10 @@ Tripo나 이미지 생성으로 만든 것이 최종 화면에 남으면 Steam �
 | level-design | 플레이어 수치를 기준으로 한 화로 간격, 갈림길, 막힘 없는지 점검 |
 | unreal-cpp-gameplay | Unreal C++ 코드 규칙 |
 | unreal-enhanced-input | 키보드와 게임패드 입력 |
+| game-test | 기능과 단계 완료 기준 확인. 확인한 것과 추정을 섞지 않는다 |
+| production-checkin (직접 작성) | 주간 점검 |
+| asset-review (직접 작성) | 그래픽 어셋 검수 |
+| playtest-session (직접 작성) | 플레이 테스트 준비와 정리 |
 
 ## 4. 넣지 않은 것 (방법만)
 
