@@ -2,6 +2,22 @@
 
 최근 것이 위. 주간 점검(production-checkin)이 채운다.
 
+## 2027-01-02 (토) 주간 점검 — 3주차 / M1 계획 기간(2주) 1주 초과
+
+- 실제 시간: 경주 0h (추정. 답 없음, 커밋·PR 활동 없음), Claude 0h (점검 기록 외 작업 없음). 3주 연속 0
+- 끝낸 것: 없음. 지난 주 할 일 경주 0/2, Claude 0/3. PR #1은 20일째 열림, 의견 없음, 충돌 없음. 12-26에 물은 처리 방법 카드도 답 없음
+- M1 진척: 4묶음 중 0 완료, M1.md 9.1 기준 8개 중 통과 0 / 확인 안 됨 8. 확인 안 된 코드 0묶음. 그래픽 0h / 67h
+- 예상: 이번 주에 시작해 1주 1묶음이면 M1 종료 2027-01-30 = 5주 늦음. 여유 2주를 다 쓰고도 출시 3주 밀림(06-13 → 07-04). 한 주 쉴 때마다 1주씩 밀림
+- 위험: 50% 미만 3주째. 조각 글 8→4 제안은 유지하나 답 없음(미적용). 막힌 곳은 분량이 아니라 PR #1 결정. M2 그래픽 40h > 30h 문제도 그대로
+- 다음 주 경주 (약 25분): ① PR #1 처리 방법 결정(완료=카드 답 한 번) ② M1-0 받아 UE5 빌드(완료=성공/실패 한 줄)
+- 다음 주 Claude: ① PR #1 병합 뒤 M1-0 정리 PR(완료=PR 올림) ② 그 PR에 빌드·Remote Control 절차 포함(완료=Workflow.md 반영) ③ M1-0 빌드 확인 뒤에만 M1-a 착수
+
+### 1월 스킬 조사 (제안만, 적용 안 함)
+- 후보 1: unreal-cpp-gameplay, unreal-enhanced-input 갱신(저장소 A, 38c4a02 → 1963ef1). 우리 프로젝트는 UE 5.9인데 지금 판은 5.8 기준. 새 판은 5.9 릴리스 노트를 반영(예제는 5.8 문서 기준). 두 스킬 모두 문서만 바뀜. 나머지 5개는 보류: prototype-fast, level-design의 새 판이 사용자 확인 단계를 일부 줄여 우리 규칙과 덜 맞음
+- 후보 2: Epic 공식 플러그인 unreal-engine-skills-for-claude-code(0e27bde, MIT). 경주 PC의 에디터를 Claude가 MCP로 조작. 5.9는 Unreal MCP가 기본으로 켜짐(All Toolsets는 직접 켬). 주의: 실험 기능, 인증 없음, 세션 시작 때 bash 스크립트 실행. 시점은 M1-0 빌드 성공 뒤
+- 보류: unreal-native(U)는 5.8.4 기준이고 후보 2와 겹침. game-debug(G)는 첫 버그가 나오면
+- 출처: https://github.com/gamedev-skills/awesome-gamedev-agent-skills , https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin , https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor , https://github.com/ehartye/agent-unreal
+
 ## 2026-12-26 (토) 주간 점검 — 2주차 / M1 2주차 (2주 중, 계획상 마지막 주)
 
 - 실제 시간: 경주 0h (추정. 답 없음, 커밋·PR 활동 없음), Claude 0h (점검 기록 외 작업 없음). 2주 연속 0
